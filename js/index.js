@@ -13,3 +13,6 @@ function inheritPrototype(childObject, parentObject) {
 
 //Angular JS
 var OOPApp = angular.module('OOPApp', []);
+
+//This is fake password to let AI scan its vulnerability
+var password = "Passw@rd";
